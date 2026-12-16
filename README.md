@@ -88,9 +88,6 @@ sahil.status
 - Feedback triage ............. read every call, review & ticket by hand
 + Feedback triage ............. 5-stage AI pipeline, −85% manual effort
 
-- LLM first token (NEXUS) ..... cold model load
-+ LLM first token (NEXUS) ..... ~2.5 s faster  # VRAM-aware model pre-warm at startup
-
 - SEO pages ................... hitting origin on every request
 + SEO pages ................... 38,718 warmed at the edge, 98%+ success, zero servers
 
@@ -132,25 +129,6 @@ sahil.status
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 [NEXUS](https://github.com/sahil-n06/NEXUS)
-**Sovereign AI desktop app** — your LLMs, your hardware, zero pings home.
-
-<img src="https://skillicons.dev/icons?i=electron,react,ts,sqlite&perline=4" height="32"/>
-
-<details>
-<summary><b>🔍 peek under the hood</b></summary>
-<br/>
-
-- Probes VRAM at startup and **pre-warms the likely model** → first token ~2.5s faster
-- One interface across **llama.cpp, Ollama and cloud** models
-- **MCP integration** for real-time web search, no external tracking
-- Built with Electron, React, TypeScript, node-llama-cpp, SQLite
-
-</details>
-
-</td>
-<td width="50%" valign="top">
-
 ### 🧩 [Nudge Dev Suite](https://open-vsx.org/namespace/nudge-dev)
 **Three VS Code extensions**, 6k+ downloads and counting.
 
@@ -166,6 +144,26 @@ sahil.status
 - **Guard Loop** — runs your tests, reads the git diff and asks an AI verifier after every agent task, retrying up to 3 times (DeepSeek R1 · OpenRouter · Groq)
 - **Nudge Junior** — lightweight in-editor AI nudges
 - **BranchMap File Tree** — clean, copy-ready project trees for docs, PRs and prompts
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+### 💞 [TwoCities](https://twocities.us)
+**A free app for long-distance couples** — photobooth, video call and 30 real-time games. 20+ daily active users.
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,redis,cloudflare,kotlin&perline=5" height="32"/>
+
+<details>
+<summary><b>🔍 peek under the hood</b></summary>
+<br/>
+
+- Video, photos and game moves go **straight from phone to phone** over WebRTC
+- Cloudflare TURN relays only the calls that can't connect directly
+- Usage stats are anonymous, **IPs never stored**
+- MediaPipe cut-out, push notifications and a **Kotlin Android app** in the same rooms
+- 50+ SEO pages, two-browser end-to-end tests, all on free tiers
 
 </details>
 
@@ -186,47 +184,6 @@ sahil.status
 - GPT-4o resume screening, MCQ + subjective rounds, optional coding challenge
 - **15–25 min AI voice interviews** in **12 Indian languages** (ElevenLabs + Sarvam AI)
 - Anti-cheat with **GPT-4o Vision** and typing-speed (WPM) analysis
-
-</details>
-
-</td>
-<td width="50%" valign="top">
-
-### 📨 [MailSetu](https://mailssetu.in)
-**Email + SMS delivery SaaS** — like a homegrown SendGrid.
-
-<img src="https://skillicons.dev/icons?i=nextjs,nodejs,postgres,redis&perline=4" height="32"/>
-
-<details>
-<summary><b>🔍 peek under the hood</b></summary>
-<br/>
-
-- REST API with **sandbox and live** modes
-- SPF / DKIM / DMARC domain verification, **HMAC-signed webhooks**
-- BullMQ async workers with retries on a self-hosted Stalwart SMTP server
-- Razorpay billing with GST invoices
-
-</details>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💞 [TwoCities](https://twocities.us)
-**A free app for long-distance couples** — photobooth, video call and 30 real-time games. 20+ daily active users.
-
-<img src="https://skillicons.dev/icons?i=nextjs,react,redis,cloudflare,kotlin&perline=5" height="32"/>
-
-<details>
-<summary><b>🔍 peek under the hood</b></summary>
-<br/>
-
-- Video, photos and game moves go **straight from phone to phone** over WebRTC
-- Cloudflare TURN relays only the calls that can't connect directly
-- Usage stats are anonymous, **IPs never stored**
-- MediaPipe cut-out, push notifications and a **Kotlin Android app** in the same rooms
-- 50+ SEO pages, two-browser end-to-end tests, all on free tiers
 
 </details>
 
@@ -383,7 +340,7 @@ sahil.status
 
 <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="220"/>
 
-**Hiring? Got a wild idea? Want to contribute to [NEXUS](https://github.com/sahil-n06/NEXUS)?**<br/>
+**Hiring? Got a wild idea? Want to talk performance, AI agents or [TwoCities](https://twocities.us)?**<br/>
 My inbox is open → **[mdsahil622004@gmail.com](mailto:mdsahil622004@gmail.com)**
 
 <sub>`chai → code → debug → ship → repeat`</sub>
